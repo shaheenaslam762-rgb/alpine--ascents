@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Alpine Ascents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-brand">
+            <img src="assets/images/final logo-png.jpeg" class="nav-logo" alt="Alpine Ascents Logo">
+            <span>Alpine Ascents</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+
+            <li><a href="about.html">About ▼</a>
+                <ul class="dropdown">
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="femouspeaks.html">Famous Peaks</a></li>
+                    <li><a href="types-style.html">Types & Techniques</a></li>
+                    <li><a href="sheltering.html">Sheltering</a></li>
+                    <li><a href="hazards.html">Hazards</a></li>
+                </ul>
+            </li>
+
+            <li><a href="records.html">Records ▼</a>
+                <ul class="dropdown">
+                    <li><a href="worldrecord.html">World Records</a></li>
+                    <li><a href="pakistanrecord.html">Pakistan Records</a></li>
+                    <li><a href="everestrecord.html">Everest Records</a></li>
+                </ul>
+            </li>
+
+            <li><a href="gallery.html">Gallery</a></li>
+
+            <li><a href="guid.html">Guidelines</a></li>
+
+            <li><a href="clubsorganizations.html">Clubs & Stories</a></li>
+            <li><a href="latestdev.html">Latest Developments</a></li>
+        </ul>
+
+        <button type="button" class="btn-nav-book" onclick="goToContact()">Book Now</button>
+    </nav>
+
+    <!-- About Alpine Ascents Section -->
+    <section class="about-box">
+        <div class="about-text">
+            <h1 style="color: #0a3d2e;">About Alpine Ascents</h1>
+            <p style="color: black;">
+                Alpine Ascents is a premium mountaineering and adventure travel company
+                dedicated to taking you beyond the ordinary. We specialize in guided
+                expeditions to the world's most iconic peaks, including K2, Mount Everest,
+                and Nanga Parbat.
+            </p>
+            <p style="color: black;">
+                Our journey began with a simple love for mountains. Today, we craft
+                luxurious yet adventurous experiences where safety, comfort, and nature
+                come together. From beginners to expert climbers, we make every climb
+                unforgettable.
+            </p>
+        </div>
+
+        <div class="about-img">
+            <img src="assets/images/about.png.jpeg" alt="Alpine Luxury">
+        </div>
+    </section>
+
+    <!-- More Details About Us -->
+    <section class="about-box">
+        <div class="about-text">
+            <h2 style="color: #0a3d2e;">More Details About Us</h2>
+
+            <h3 style="color: #0a3d2e;">1. What is Alpine Ascents?</h3>
+            <p>
+                Alpine Ascents is a mountain travel company that takes people on safe,
+                luxurious, and unforgettable journeys through the Himalayas, Karakoram, and Alps.
+            </p>
+
+            <h3 style="color: #0a3d2e;">2. Our Mission</h3>
+            <p>
+                Our mission is to make mountaineering safe and accessible for everyone.
+                We combine adventure, comfort, and nature to turn every trip into
+                a memory that lasts forever.
+            </p>
+
+            <h3 style="color: #0a3d2e;">3. Why Choose Us?</h3>
+            <p>
+                Expert guides, reliable base camps, and complete safety. We take care of
+                everything, so you can focus only on the adventure.
+            </p>
+        </div>
+
+        <div class="about-img">
+            <img src="assets/images/aboutdetail.png.png" alt="Alpine Ascents">
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose-section">
+        <h2>Why Choose Us?</h2>
+        <p class="section-subtitle">We make your mountain journey safe, memorable and unforgettable.</p>
+
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon">🏔️</div>
+                <h3>Expert Guides</h3>
+                <p>Our guides have 10+ years of experience and know every mountain trail very well.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🛡️</div>
+                <h3>Safety First</h3>
+                <p>Every trek includes complete safety equipment, oxygen and first-aid support.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🏔️</div>
+                <h3>Best Peaks of Pakistan</h3>
+                <p>From K2 to Nanga Parbat, we offer the best trekking routes in Pakistan.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">💰</div>
+                <h3>Affordable Price</h3>
+                <p>Best quality experience at the best price. No hidden charges, ever.</p>
+            </div>
+        </div>
+
+        <div class="why-cta">
+            <button type="button" class="btn-primary-pill" onclick="goToBook()">Send Message</button>
+        </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p class="contact-subtitle">Have questions about your next adventure? Send us a message!</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p class="contact-desc">We would love to hear from you. Our team replies within 24 hours.</p>
+                <p>📍 <b>Address:</b> Main Boulevard, Karachi, Pakistan</p>
+                <p>📞 <b>Phone:</b> +92 300 1234567</p>
+                <p>✉️ <b>Email:</b> info@alpineascents.com</p>
+                <p>🕒 <b>Timings:</b> Mon - Sat, 9 AM - 6 PM</p>
+            </div>
+
+            <div id="form" class="contact-form-box">
+                <form id="contactForm">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" required placeholder="Enter your name">
+
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail" required placeholder="Enter your email">
+
+                    <label for="contactMessage">Your Message</label>
+                    <textarea id="contactMessage" required placeholder="Write your message..." rows="4"></textarea>
+
+                    <button type="submit" class="btn-primary-pill btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

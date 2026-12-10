@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Peaks - Alpine Ascents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="main-nav">
+        <div class="nav-brand">
+            <img src="assets/images/final logo-png.jpeg" class="nav-logo" alt="Alpine Ascents Logo">
+            <span>Alpine Ascents</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+
+            <li><a href="about.html">About ▼</a>
+                <ul class="dropdown">
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="femouspeaks.html">Famous Peaks</a></li>
+                    <li><a href="types-style.html">Types & Techniques</a></li>
+                    <li><a href="sheltering.html">Sheltering</a></li>
+                    <li><a href="hazards.html">Hazards</a></li>
+                </ul>
+            </li>
+
+            <li><a href="records.html">Records ▼</a>
+                <ul class="dropdown">
+                    <li><a href="worldrecord.html">World Records</a></li>
+                    <li><a href="pakistanrecord.html">Pakistan Records</a></li>
+                    <li><a href="everestrecord.html">Everest Records</a></li>
+                </ul>
+            </li>
+
+            <li><a href="gallery.html">Gallery</a></li>
+
+            <li><a href="guid.html">Guidelines</a></li>
+
+            <li><a href="clubsorganizations.html">Clubs & Stories</a></li>
+            <li><a href="latestdev.html">Latest Developments</a></li>
+        </ul>
+
+        <button type="button" class="btn-nav-book" onclick="goToContact()">Book Now</button>
+    </nav>
+
+    <div style="padding: 50px 30px; text-align: center; max-width: 1150px; margin: 0 auto;">
+        <h1 style="color: #0a3d2e;">Famous Peaks</h1>
+        <h3 style="color: #1a2e1f; font-weight: 500; margin-bottom: 35px;">Explore our most iconic mountain destinations
+        </h3>
+
+        <div style="display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; margin-bottom: 25px;">
+            <!-- Card 1 -->
+            <div
+                style="flex: 1; min-width: 300px; max-width: 350px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding-bottom: 22px; overflow: hidden;">
+                <img src="assets/images/mount everest-png.jpeg" alt="Mount Everest"
+                    style="width: 100%; height: 190px; object-fit: cover;">
+                <div style="padding: 18px;">
+                    <h3 style="color: #0a3d2e; margin: 0 0 8px;">Mount Everest</h3>
+                    <h4 style="margin: 0 0 6px; color: #0a3d2e; font-size: 14px;">Nepal–Tibet (China Border), Himalayas
+                    </h4>
+                    <p style="font-size: 13.5px; color: black; font-weight: bold;">8,848.86 m (29,031.7 ft)</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Why Famous:</b> World's highest
+                        mountain. First Ascent: 1953 by Sir Edmund Hillary and Tenzing Norgay.</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Challenge:</b> Extreme altitude,
+                        harsh weather, and technical difficulties. <b>Routes:</b> South Col, North Col, and West Ridge.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                style="flex: 1; min-width: 300px; max-width: 350px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding-bottom: 22px; overflow: hidden;">
+                <img src="assets/images/k2-png.jpeg" alt="K2" style="width: 100%; height: 190px; object-fit: cover;">
+                <div style="padding: 18px;">
+                    <h3 style="color: #0a3d2e; margin: 0 0 8px;">K2</h3>
+                    <h4 style="margin: 0 0 6px; color: #0a3d2e; font-size: 14px;">Karakoram Range, Pakistan–China Border
+                    </h4>
+                    <p style="font-size: 13.5px; color: black; font-weight: bold;">8,611 m (28,251 ft)</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Why Famous:</b> Known as the "Savage
+                        Mountain" and second highest peak in the world. First Ascent: 1954 by Lino Lacedelli and Achille
+                        Compagnoni.</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Challenge:</b> Steep rock and ice
+                        faces, exposed ridges, and unpredictable storms. <b>Routes:</b> Abruzzi Spur, West Ridge, North
+                        Ridge.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                style="flex: 1; min-width: 300px; max-width: 350px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding-bottom: 22px; overflow: hidden;">
+                <img src="assets/images/kengchenjunka-png.jpeg" alt="Kangchenjunga"
+                    style="width: 100%; height: 190px; object-fit: cover;">
+                <div style="padding: 18px;">
+                    <h3 style="color: #0a3d2e; margin: 0 0 8px;">Kangchenjunga</h3>
+                    <h4 style="margin: 0 0 6px; color: #0a3d2e; font-size: 14px;">Nepal–India Border, Eastern Himalaya
+                    </h4>
+                    <p style="font-size: 13.5px; color: black; font-weight: bold;">8,586 m (28,169 ft)</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Why Famous:</b> Third highest
+                        mountain in the world, revered in local traditions. First Ascent: 1955 by Joe Brown and George
+                        Band.</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Challenge:</b> Remote approaches,
+                        avalanche-prone slopes, and severe weather. <b>Routes:</b> Southwest Face, Northwest Face.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+                style="flex: 1; min-width: 300px; max-width: 350px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding-bottom: 22px; overflow: hidden;">
+                <img src="assets/images/nanga-parebat.png" alt="Nanga Parbat"
+                    style="width: 100%; height: 190px; object-fit: cover;">
+                <div style="padding: 18px;">
+                    <h3 style="color: #0a3d2e; margin: 0 0 8px;">Nanga Parbat</h3>
+                    <h4 style="margin: 0 0 6px; color: #0a3d2e; font-size: 14px;">Gilgit-Baltistan, Pakistan</h4>
+                    <p style="font-size: 13.5px; color: black; font-weight: bold;">8,126 m (26,660 ft)</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Why Famous:</b> Known as the "Killer
+                        Mountain" and features the massive Rupal Face. First Ascent: 1953 by Hermann Buhl.</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Challenge:</b> Steep and exposed
+                        routes, difficult weather, and long approach. <b>Routes:</b> Rupal Face, Diamir Face, Rakhiot
+                        Face.</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div
+                style="flex: 1; min-width: 300px; max-width: 350px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding-bottom: 22px; overflow: hidden;">
+                <img src="assets/images/matterhond.png" alt="Matterhorn"
+                    style="width: 100%; height: 190px; object-fit: cover;">
+                <div style="padding: 18px;">
+                    <h3 style="color: #0a3d2e; margin: 0 0 8px;">Matterhorn</h3>
+                    <h4 style="margin: 0 0 6px; color: #0a3d2e; font-size: 14px;">Switzerland / Italy Border</h4>
+                    <p style="font-size: 13.5px; color: black; font-weight: bold;">4,478 m (14,692 ft)</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Why Famous:</b> Iconic pyramid-shaped
+                        mountain and one of the most photographed peaks. First Ascent: 1865 by Edward Whymper and party.
+                    </p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Challenge:</b> Technical climbing,
+                        exposed ridges, and fast-changing Alpine weather. <b>Routes:</b> Hörnli Ridge, North Face, South
+                        Face.</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div
+                style="flex: 1; min-width: 300px; max-width: 350px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding-bottom: 22px; overflow: hidden;">
+                <img src="assets/images/mount-blance.png" alt="Mont Blanc"
+                    style="width: 100%; height: 190px; object-fit: cover;">
+                <div style="padding: 18px;">
+                    <h3 style="color: #0a3d2e; margin: 0 0 8px;">Mont Blanc</h3>
+                    <h4 style="margin: 0 0 6px; color: #0a3d2e; font-size: 14px;">France / Italy Border</h4>
+                    <p style="font-size: 13.5px; color: black; font-weight: bold;">4,808 m (15,774 ft)</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Why Famous:</b> Highest peak in the
+                        Alps. First Ascent: 1786 by Michel-Gabriel Paccard and Jacques Balmat.</p>
+                    <p style="color: black; font-size: 14px; text-align: left;"><b>Challenge:</b> Glaciers, crevasses,
+                        and high altitude. <b>Routes:</b> Goûter Route, Cosmiques Route, Grands Mulets Route.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose-section">
+        <h2>Why Choose Us?</h2>
+        <p class="section-subtitle">We make your mountain journey safe, memorable and unforgettable.</p>
+
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon">🏔️</div>
+                <h3>Expert Guides</h3>
+                <p>Our guides have 10+ years of experience and know every mountain trail very well.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🛡️</div>
+                <h3>Safety First</h3>
+                <p>Every trek includes complete safety equipment, oxygen and first-aid support.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🏔️</div>
+                <h3>Best Peaks of Pakistan</h3>
+                <p>From K2 to Nanga Parbat, we offer the best trekking routes in Pakistan.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">💰</div>
+                <h3>Affordable Price</h3>
+                <p>Best quality experience at the best price. No hidden charges, ever.</p>
+            </div>
+        </div>
+
+        <div class="why-cta">
+            <button type="button" class="btn-primary-pill" onclick="goToBook()">Send Message</button>
+        </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p class="contact-subtitle">Have questions about your next adventure? Send us a message!</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p class="contact-desc">We would love to hear from you. Our team replies within 24 hours.</p>
+                <p>📍 <b>Address:</b> Main Boulevard, Karachi, Pakistan</p>
+                <p>📞 <b>Phone:</b> +92 300 1234567</p>
+                <p>✉️ <b>Email:</b> info@alpineascents.com</p>
+                <p>🕒 <b>Timings:</b> Mon - Sat, 9 AM - 6 PM</p>
+            </div>
+
+            <div id="form" class="contact-form-box">
+                <form id="contactForm">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" required placeholder="Enter your name">
+
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail" required placeholder="Enter your email">
+
+                    <label for="contactMessage">Your Message</label>
+                    <textarea id="contactMessage" required placeholder="Write your message..." rows="4"></textarea>
+
+                    <button type="submit" class="btn-primary-pill btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
